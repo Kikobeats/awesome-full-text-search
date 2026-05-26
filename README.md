@@ -9,6 +9,7 @@
 * [Memory](#memory)
 * [UI Interface](#ui-interface)
 * [Datasets](#datasets)
+* [PostgreSQL](#postgresql)
 * [Projects](#projects)
 
 ## MongoDB
@@ -52,6 +53,10 @@
 ## Datasets
 
 * [algolia/datasets](https://github.com/algolia/datasets) - Interesting datasets you could use with Algolia.
+
+## PostgreSQL
+
+* [psql_bm25s](https://github.com/Intelligent-Internet/psql_bm25s) - PostgreSQL extension for BM25-family full-text retrieval with native indexing and SQL query APIs.
 
 ## Projects
 
