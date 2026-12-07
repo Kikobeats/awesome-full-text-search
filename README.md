@@ -42,6 +42,7 @@
 * [flexsearch](https://github.com/nextapps-de/flexsearch) - Next-Generation full text search library for Browser and Node.js.
 * [tinysearch](https://github.com/tinysearch/tinysearch) - This is a lightweight, fast, full-text search engine for static websites.
 * [stork](https://github.com/jameslittle230/stork) - Fast web search, made for static sites.
+* [kiara-ts](https://github.com/kapoorlabs/kiara-ts) - Browser-first, zero-dependency TypeScript library for structured and typo-tolerant search over in-memory data.
   
 ## UI Interface
 
